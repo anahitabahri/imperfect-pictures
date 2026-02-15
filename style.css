@@ -1,0 +1,116 @@
+body {
+  font-family: 'Space Mono', monospace;
+  font-weight: 300;
+  margin: 0;
+  padding: 2rem;
+  background-color: #323232;
+  color: #f6eee3;
+  overflow-x: hidden;
+  position: relative;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+  position: relative;
+  z-index: 2;
+}
+
+.hero {
+  padding-top: 4vh;
+}
+
+.center {
+  text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+.note {
+  margin-top: 0.75rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.95;
+}
+
+.hint {
+  margin-top: 2.25rem;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.kbd {
+  display: inline-block;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid rgba(246, 238, 227, 0.25);
+  border-radius: 6px;
+  font-size: 0.85em;
+  opacity: 0.9;
+}
+
+
+.links {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centers the list items */
+}
+
+.links li {
+  margin: 0.85rem 0;
+  text-align: center;
+}
+
+/* Canvas sits behind everything */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;        /* was -1 */
+  pointer-events: none;
+}
+
+/* Links */
+a {
+  color: #b8a9ff;
+  text-decoration: none;
+  /* transition: color 0.25s ease; */
+}
+
+a:hover {
+  color: #e6e1ff;
+}
+
+a:visited {
+  color: #8f86c9;
+}
+
+/* Optional: your existing utility bits (kept lightweight) */
+.bold { font-weight: 700; }
+img, video {
+  display: block;
+  max-width: 100%;
+  margin: 1rem 0;
+  border-radius: 8px;
+} 
+
+.eye-header {
+  margin: 0px auto 48px;
+  max-width: 600px;
+  position: relative;
+  z-index: 1;
+}
+
+
+.ascii-eye {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated; /* optional — remove if it looks wrong */
+  opacity: 0.95;
+}
